@@ -59,7 +59,7 @@ jobs:
             | tail -n 300 > "$RUNNER_TEMP/ci-failure.log"
 
       - name: Ask Claude for a fix
-        uses: anthropics/claude-code-action@d1f58ad5e6f4d2b79547e63e37c2116064135896 # v1
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           prompt: |
